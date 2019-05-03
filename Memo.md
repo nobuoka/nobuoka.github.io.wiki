@@ -10,3 +10,5 @@
     * Windows Hypervisor Platform
     * Windows Subsystem for Linux
 * [Docker Desktop](https://www.docker.com/products/docker-desktop) インストール
+* [Visual Studio Code](https://code.visualstudio.com/) インストール
+* Git セットアップ : https://vividcode.hatenablog.com/entry/memo/git-for-windows-10
