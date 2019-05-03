@@ -9,6 +9,7 @@
     * Hyper-V : 場合によっては仮想化がオフになっていることがあるので、UEFI 設定で仮想化をオンにする。 (ASRock B450 Gaming-ITX/ac では Advanced / CPU Configuration の SVM Mode)
     * Windows Hypervisor Platform
     * Windows Subsystem for Linux
+* [PowerShell 6](https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-powershell-core-on-windows?view=powershell-6) インストール
+* Git セットアップ : https://vividcode.hatenablog.com/entry/memo/git-for-windows-10
 * [Docker Desktop](https://www.docker.com/products/docker-desktop) インストール
 * [Visual Studio Code](https://code.visualstudio.com/) インストール
-* Git セットアップ : https://vividcode.hatenablog.com/entry/memo/git-for-windows-10
