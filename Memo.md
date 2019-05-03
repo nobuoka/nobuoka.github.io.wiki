@@ -9,3 +9,4 @@
     * Hyper-V : 場合によっては仮想化がオフになっていることがあるので、UEFI 設定で仮想化をオンにする。 (ASRock B450 Gaming-ITX/ac では Advanced / CPU Configuration の SVM Mode)
     * Windows Hypervisor Platform
     * Windows Subsystem for Linux
+* [Docker Desktop](https://www.docker.com/products/docker-desktop) インストール
