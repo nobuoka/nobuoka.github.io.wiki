@@ -5,3 +5,7 @@
 * OneDrive 設定
 * [KeePass 2](https://keepass.info/download.html) インストール
 * [Firefox](https://www.mozilla.org/ja/firefox/new/) インストール
+* 「Windows の機能」 にていくつか有効化する
+    * Hyper-V : 場合によっては仮想化がオフになっていることがあるので、UEFI 設定で仮想化をオンにする。 (ASRock B450 Gaming-ITX/ac では Advanced / CPU Configuration の SVM Mode)
+    * Windows Hypervisor Platform
+    * Windows Subsystem for Linux
