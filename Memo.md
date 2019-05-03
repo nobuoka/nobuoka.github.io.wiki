@@ -12,4 +12,5 @@
 * [PowerShell 6](https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-powershell-core-on-windows?view=powershell-6) インストール
 * Git セットアップ : https://vividcode.hatenablog.com/entry/memo/git-for-windows-10
 * [Docker Desktop](https://www.docker.com/products/docker-desktop) インストール
+    * 設定でメモリ割り当てなどを増やしてあげる
 * [Visual Studio Code](https://code.visualstudio.com/) インストール
